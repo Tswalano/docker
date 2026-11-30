@@ -1,0 +1,165 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f5f6fa;
+    color: #202435;
+    font-family: Inter, Arial, sans-serif;
+}
+
+.container {
+    width: min(620px, 92%);
+    margin: 90px auto;
+}
+
+header {
+    margin-bottom: 30px;
+}
+
+.eyebrow {
+    color: #6366f1;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+h1 {
+    font-size: 42px;
+    margin: 12px 0 5px;
+}
+
+h1 span {
+    color: #6366f1;
+}
+
+header p,
+footer {
+    color: #777d90;
+}
+
+.todo-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 35px #2024350d;
+}
+
+.add-form {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid #e3e5ed;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+button {
+    cursor: pointer;
+    border: 0;
+}
+
+.add-form button {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    background: #6366f1;
+    color: white;
+    padding: 0 20px;
+    border-radius: 8px;
+}
+
+.toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 25px 0 15px;
+    color: #777d90;
+    font-size: 13px;
+}
+
+.filters {
+    display: flex;
+    gap: 5px;
+}
+
+.filters button {
+    background: transparent;
+    padding: 7px 9px;
+    text-transform: capitalize;
+    color: #777d90;
+    border-radius: 6px;
+}
+
+.filters button.selected {
+    background: #eeeeff;
+    color: #5558db;
+}
+
+.todo-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 0;
+    border-top: 1px solid #f0f0f4;
+}
+
+.todo-item span {
+    flex: 1;
+    font-size: 14px;
+}
+
+.todo-item .done {
+    text-decoration: line-through;
+    color: #a0a3ad;
+}
+
+.check,
+.delete {
+    display: flex;
+    background: transparent;
+    padding: 3px;
+}
+
+.delete {
+    color: #999;
+}
+
+.delete:hover {
+    color: #dc2626;
+}
+
+.empty {
+    padding: 30px 0;
+    text-align: center;
+    color: #999;
+    font-size: 14px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 12px;
+}
+
+@media (max-width: 480px) {
+    .container {
+        margin: 45px auto;
+    }
+
+    .todo-card {
+        padding: 16px;
+    }
+
+    .toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
